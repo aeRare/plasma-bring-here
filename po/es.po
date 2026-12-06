@@ -1,0 +1,110 @@
+# Spanish translations for Bring Here.
+# Recovered from the catalog shipped in version 0.4.2.
+
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: es\n"
+
+msgid "%1 · Bring here (%2)"
+msgstr "%1 · Traer aquí (%2)"
+
+msgid "Another panel is querying KWin. Try again."
+msgstr "Otro panel está consultando KWin. Inténtalo de nuevo."
+
+msgid "Bring Here"
+msgstr "Traer aquí"
+
+msgid "Bring to %1"
+msgstr "Traer a %1"
+
+msgid "By monitor"
+msgstr "Por monitor"
+
+msgid "Choose a source monitor."
+msgstr "Elige un monitor de origen."
+
+msgid "Clear filter"
+msgstr "Limpiar filtro"
+
+msgid "Could not contact KWin. Check the session log."
+msgstr "No se pudo contactar con KWin. Revisa el registro de la sesión."
+
+msgid "Could not register the local reply handler."
+msgstr "No se pudo registrar la respuesta local."
+
+msgid "Could not run the request. Check the widget requirements."
+msgstr "No se pudo ejecutar la consulta. Comprueba los requisitos del widget."
+
+msgid "Could not uniquely identify the panel screen."
+msgstr "No se pudo identificar la pantalla del panel sin ambigüedad."
+
+msgid "Filter by window or screen"
+msgstr "Filtrar por ventana o pantalla"
+
+msgid "Invalid panel geometry."
+msgstr "Geometría de panel inválida."
+
+msgid "Invalid selection."
+msgstr "Selección inválida."
+
+msgid "KWin could not complete the request."
+msgstr "KWin no pudo completar la solicitud."
+
+msgid "KWin did not assign a dedicated path to the widget."
+msgstr "KWin no asignó una ruta exclusiva al widget."
+
+msgid "KWin did not confirm the move. Refresh the list."
+msgstr "KWin no confirmó el traslado. Actualiza la lista."
+
+msgid "KWin did not load the widget action."
+msgstr "KWin no cargó la acción del widget."
+
+msgid "KWin did not respond. Check where the window is before trying again."
+msgstr "KWin no respondió. Comprueba dónde quedó la ventana antes de reintentar."
+
+msgid "Looking for windows…"
+msgstr "Buscando ventanas…"
+
+msgid "Move not confirmed. Check the destination before trying again."
+msgstr "Traslado sin confirmar. Comprueba el destino antes de reintentar."
+
+msgid "Moved: %1 · Unconfirmed: %2"
+msgstr "Trasladadas: %1 · Sin confirmar: %2"
+
+msgid "Moving…"
+msgstr "Moviendo…"
+
+msgid "No matches."
+msgstr "No hay coincidencias."
+
+msgid "No movable windows on other screens."
+msgstr "No hay ventanas elegibles en otras pantallas."
+
+msgid "No response. Check the destination before trying again."
+msgstr "Sin respuesta. Comprueba el destino antes de reintentar."
+
+msgid "Refresh"
+msgstr "Actualizar"
+
+msgid "Tap the window you want to bring here."
+msgstr "Toca la ventana que quieres traer."
+
+msgid "The local widget installation could not be found."
+msgstr "No se encontró la instalación local del widget."
+
+msgid "The screens or windows changed. Refresh before moving."
+msgstr "Cambiaron las pantallas o las ventanas. Actualiza antes de moverlas."
+
+msgid "The window or destination changed. Refresh the list."
+msgstr "Cambió la ventana o su destino. Actualiza la lista."
+
+msgid "Untitled window"
+msgstr "Ventana sin título"
+
+msgid "Window moved."
+msgstr "Ventana trasladada."
+
+msgid "Windows"
+msgstr "Ventanas"
+
+msgid "Windows moved: %1"
+msgstr "Ventanas trasladadas: %1"

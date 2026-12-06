@@ -1,0 +1,15 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "io.github.aerare.bringhere",
+    "Name": "Bring Here",
+    "Description": "Bring one window or a monitor's windows to the screen containing this panel",
+    "Icon": "window-duplicate",
+    "Category": "Windows and Tasks",
+    "Version": "0.4.2",
+    "Name[es]": "Traer aquí",
+    "Description[es]": "Trae una ventana o las de un monitor al panel de esta pantalla",
+    "License": "GPL-3.0-or-later"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}
